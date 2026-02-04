@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Mengatur cara halaman ditampilkan di perangkat mobile. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Memberikan ringkasan singkat tentang isi halaman web. -->
+    <meta
+      name="description"
+      content="This is single page CV. The first project based on roadmap.sh"
+    />
+    <!-- Menyatakan siapa pembuat atau penulis halaman web. -->
+    <meta name="author" content="Taupik Al Muzaki" />
+    <!-- Menentukan nama situs saat halaman dibagikan di media sosial. -->
+    <meta property="og:site_name" content="Single Page CV" />
+    <!-- Judul yang muncul saat halaman dibagikan ke media sosial. -->
+    <meta property="og:title" content="CV Taupik Al Muzaki" />
+    <!-- Deskripsi halaman khusus untuk social media preview. -->
+    <meta
+      property="og:description"
+      content="This is single page CV. My first frontend project based on roadmap.sh"
+    />
+    <!-- Menentukan jenis konten halaman. -->
+    <!-- Nilai umum: website, article, profile -->
+    <meta property="og:type" content="website" />
+    <!-- Gambar preview yang muncul saat link dibagikan. -->
+    <meta property="og:image" content="./assets/images/logo.svg" />
+    <!-- URL kanonik yang mewakili halaman tersebut. -->
+    <meta property="og:url" content="https://taupikalmuzaki77.github.io" />
+    <!-- Menentukan favicon, ikon kecil yang merepresentasikan website. -->
+    <link rel="icon" href="./assets/images/logo.svg" />
+    <!-- Import css -->
+    <link rel="stylesheet" href="./assets/css/output.css" />
+
+    <title>Tooltip UI</title>
+  </head>
+  <body>
+    <div class="flex items-center justify-center min-h-screen">
+      <span class="flex justify-between gap-10">
+        <!-- Item start -->
+        <div class="relative group">
+          <a href="#" class="border p-3 cursor-pointer font-bold">Home</a>
+          <!-- box -->
+          <p
+            class="bg-black text-white p-3 rounded-md absolute -translate-x-1/2 left-1/2 bottom-full mb-2 whitespace-nowrap hidden group-hover:flex"
+          >
+            ini adalah isi tooltip
+          </p>
+          <!-- panah -->
+          <span
+            class="absolute bottom-full -translate-x-1/2 left-1/2 w-0 h-0 border-l-10 border-r-10 border-t-10 border-l-transparent border-r-transparent border-t-black hidden group-hover:flex"
+          ></span>
+        </div>
+        <!-- Item end -->
+        <!-- Item start -->
+        <div class="relative group">
+          <a href="#" class="border p-3 cursor-pointer font-bold">Projects</a>
+          <!-- box -->
+          <p
+            class="bg-black text-white p-3 rounded-md absolute -translate-x-1/2 left-1/2 bottom-full mb-2 whitespace-nowrap hidden group-hover:flex"
+          >
+            Here is everything i have built
+          </p>
+          <!-- panah -->
+          <span
+            class="absolute bottom-full -translate-x-1/2 left-1/2 w-0 h-0 border-l-10 border-r-10 border-t-10 border-l-transparent border-r-transparent border-t-black hidden group-hover:flex"
+          ></span>
+        </div>
+        <!-- Item end -->
+        <!-- Item start -->
+        <div class="relative group">
+          <a href="#" class="border p-3 cursor-pointer font-bold">Blog</a>
+          <!-- box -->
+          <p
+            class="bg-black text-white p-3 rounded-md absolute -translate-x-1/2 left-1/2 bottom-full mb-2 whitespace-nowrap hidden group-hover:flex"
+          >
+            CSS is so fun
+          </p>
+          <!-- panah -->
+          <span
+            class="absolute bottom-full -translate-x-1/2 left-1/2 w-0 h-0 border-l-10 border-r-10 border-t-10 border-l-transparent border-r-transparent border-t-black hidden group-hover:flex"
+          ></span>
+        </div>
+        <!-- Item end -->
+      </span>
+    </div>
+  </body>
+</html>
